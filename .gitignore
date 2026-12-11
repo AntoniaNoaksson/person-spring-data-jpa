@@ -31,8 +31,5 @@ build/
 
 ### VS Code ###
 .vscode/
- ###Databas uppgifter###
+ ###Databas configuration###
 /src/main/resources/application.properties
-
- ###IntelliJ###
-.idea
